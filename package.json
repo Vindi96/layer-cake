@@ -15,6 +15,7 @@
     "@sanity/icons": "^5.4.1",
     "@sanity/image-url": "^2.2.0",
     "@sanity/vision": "^7.1.0",
+    "dayjs": "^1.11.23",
     "next": "16.5.2",
     "next-sanity": "^13.5.2",
     "react": "19.3.1",
@@ -24,6 +25,7 @@
   },
   "devDependencies": {
     "@tailwindcss/turbopack": "4.3.3",
+    "@tailwindcss/typography": "^0.5.20",
     "@types/node": "^20",
     "@types/react": "^19",
     "@types/react-dom": "^19",
